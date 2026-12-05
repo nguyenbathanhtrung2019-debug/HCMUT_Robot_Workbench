@@ -1,0 +1,6 @@
+{
+  "project_name": "MotoMINI_6DOF_Lab_Workbench",
+  "default_mode": 0,
+  "udp_hse_port": 10040,
+  "collision_tolerance_mm": 0.8
+}
